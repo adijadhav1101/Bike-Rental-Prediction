@@ -210,3 +210,10 @@ The final model uses historical rental patterns, weather conditions, and calenda
 
 This project also demonstrates how Machine Learning models can be integrated into an interactive web application using Streamlit, making predictions easier for users to access and understand.
 
+## 12. Live Application
+
+The Bike Rental Prediction application is deployed using Streamlit Community Cloud.
+
+**Try the live application here:**
+
+[🚲 Bike Rental Prediction – Live Demo](https://bike-rental-prediction-aditya.streamlit.app/)
