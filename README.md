@@ -220,4 +220,6 @@ The Bike Rental Prediction application is deployed using Streamlit Community Clo
 
 ## Project Screenshot
 
-[View Bike Rental Prediction Screenshot (PDF)](./Bike Rental Prediction · Streamlit.pdf)
+## Project Screenshot
+
+[View Bike Rental Prediction Screenshot (PDF)](./Bike%20Rental%20Prediction%20%C2%B7%20Streamlit.pdf)
