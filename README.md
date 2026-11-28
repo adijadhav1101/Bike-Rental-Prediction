@@ -217,3 +217,7 @@ The Bike Rental Prediction application is deployed using Streamlit Community Clo
 **Try the live application here:**
 
 [🚲 Bike Rental Prediction – Live Demo](https://bike-rental-prediction-aditya.streamlit.app/)
+
+## Project Screenshot
+
+[View Bike Rental Prediction Screenshot (PDF)](./Bike Rental Prediction · Streamlit.pdf)
